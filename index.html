@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FeeTrack | School Management</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6fb;
+      color: #17243b;
+    }
+    .sidebar {
+      width: 230px;
+      height: 100vh;
+      position: fixed;
+      background: #172b4d;
+      color: white;
+      padding: 28px 20px;
+    }
+    .logo { font-size: 25px; font-weight: bold; margin-bottom: 40px; }
+    .nav { padding: 13px; margin: 8px 0; border-radius: 8px; cursor: pointer; }
+    .nav.active, .nav:hover { background: #31558a; }
+    main { margin-left: 230px; padding: 35px; }
+    h1 { margin-top: 0; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+      gap: 18px;
+      margin: 25px 0;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 2px 10px #172b4d0d;
+    }
+    .number { font-size: 27px; font-weight: bold; margin-top: 12px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    th, td { padding: 16px; text-align: left; border-bottom: 1px solid #eee; }
+    th { background: #edf2fa; }
+    .paid { color: #168653; font-weight: bold; }
+    .unpaid { color: #d34b4b; font-weight: bold; }
+    button {
+      background: #2864c5;
+      color: white;
+      border: none;
+      padding: 11px 17px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    @media(max-width:650px) {
+      .sidebar { width: 65px; padding: 15px 8px; }
+      .logo { font-size: 12px; }
+      .nav { font-size: 11px; padding: 10px 3px; }
+      main { margin-left: 65px; padding: 18px; }
+      th, td { padding: 9px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">FeeTrack.</div>
+    <div class="nav active">Dashboard</div>
+    <div class="nav">Students</div>
+    <div class="nav">Payments</div>
+    <div class="nav">Receipts</div>
+    <div class="nav">Reports</div>
+    <div class="nav">Settings</div>
+  </aside>
+
+  <main>
+    <h1>Dashboard</h1>
+    <p>Welcome back, Administrator!</p>
+
+    <section class="cards">
+      <div class="card">Total Students<div class="number">250</div></div>
+      <div class="card">Collected This Month<div class="number">PKR 450,000</div></div>
+      <div class="card">Outstanding Fees<div class="number">PKR 85,000</div></div>
+      <div class="card">Unpaid Students<div class="number">32</div></div>
+    </section>
+
+    <h2>Recent Payments</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Student</th>
+          <th>Class</th>
+          <th>Amount</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Ali Ahmed</td><td>Grade 7</td><td>PKR 3,000</td><td class="paid">Paid</td></tr>
+        <tr><td>Hassan Khan</td><td>Grade 8</td><td>PKR 2,000</td><td class="unpaid">Unpaid</td></tr>
+        <tr><td>Ahmed Raza</td><td>Grade 6</td><td>PKR 3,000</td><td class="paid">Paid</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
